@@ -1,2 +1,7 @@
-# demo-estudio-ivaldi-abogados
-Demo web para Estudio Ivaldi Abogados — diseñada por eterlab.
+# Estudio Ivaldi Abogados
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
